@@ -1,0 +1,5 @@
+# using input(message)
+a=input("Enter a value:")
+print(a,type(a))
+s=set(a)
+print(s)

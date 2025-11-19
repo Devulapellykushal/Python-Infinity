@@ -1,0 +1,11 @@
+# Program for demonstrating Relational Operators
+a=int(input("Enter Value of a:"))
+b=int(input("Enter Value of b:"))
+print("*"*50)
+print("\t\t{} < {}= {}".format(a,b,a<b))
+print("\t\t{} > {} = {}".format(a,b,a>b))
+print("\t\t{} == {} = {}".format(a,b,a==b))
+print("\t\t{} != {} = {}".format(a,b,a!=b))
+print("\t\t{} >= {} = {}".format(a,b,a>=b))
+print("\t\t{} <= {} = {}".format(a,b,a<=b))
+print("*"*50)
